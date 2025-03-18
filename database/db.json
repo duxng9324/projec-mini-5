@@ -1,0 +1,270 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "fullName": "Nguyễn Văn A",
+      "email": "nguyenvana@example.com",
+      "password": "hashed_password_1",
+      "token": "token_abc123"
+    },
+    {
+      "id": "2",
+      "fullName": "Trần Thị B",
+      "email": "tranthib@example.com",
+      "password": "hashed_password_2",
+      "token": "token_xyz789"
+    },
+    {
+      "id": "3",
+      "fullName": "Dũng Đẹp Trai",
+      "email": "dungdeptrai@gmail.com",
+      "passwoed": "12345678",
+      "token": "yz2MqpOsB1xR"
+    },
+    {
+      "id": "4",
+      "fullName": "Dũng đẹp trai",
+      "email": "ongdungdz@gmail.com",
+      "password": "1234",
+      "token": "NDsgaOC7sQrC"
+    },
+    {
+      "id": "5",
+      "fullName": "Dũng đẹp trai",
+      "email": "duxng9324@gmail.com",
+      "password": "1234",
+      "token": "g8e8IzkS1C43"
+    },
+    {
+      "id": "f5b3",
+      "fullName": "dxcfvghbn",
+      "email": "hehe@gmail.com",
+      "password": "1234",
+      "token": "cxy3pl4yRLQa"
+    }
+  ],
+  "topics": [
+    {
+      "id": "1",
+      "name": "Toán học"
+    },
+    {
+      "id": "2",
+      "name": "Lịch sử"
+    },
+    {
+      "id": "3",
+      "name": "Vật lý"
+    }
+  ],
+  "questions": [
+    {
+      "id": "1",
+      "topicId": 1,
+      "question": "2 + 2 bằng bao nhiêu?",
+      "answers": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "2",
+      "topicId": 1,
+      "question": "Căn bậc hai của 16 là bao nhiêu?",
+      "answers": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correctAnswer": 2
+    },
+    {
+      "id": "3",
+      "topicId": 2,
+      "question": "Năm 1945 có sự kiện gì ở Việt Nam?",
+      "answers": [
+        "Chiến thắng Điện Biên Phủ",
+        "Cách mạng tháng Tám",
+        "Thành lập Đảng Cộng sản",
+        "Thống nhất đất nước"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "4",
+      "topicId": 2,
+      "question": "Ai là vị vua đầu tiên của nhà Nguyễn?",
+      "answers": [
+        "Gia Long",
+        "Minh Mạng",
+        "Tự Đức",
+        "Bảo Đại"
+      ],
+      "correctAnswer": 0
+    },
+    {
+      "id": "5",
+      "topicId": 3,
+      "question": "Định luật nào phát biểu rằng lực bằng khối lượng nhân gia tốc?",
+      "answers": [
+        "Định luật I Newton",
+        "Định luật II Newton",
+        "Định luật III Newton",
+        "Định luật vạn vật hấp dẫn"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "6",
+      "topicId": 3,
+      "question": "Âm thanh truyền tốt nhất qua môi trường nào?",
+      "answers": [
+        "Không khí",
+        "Chân không",
+        "Nước",
+        "Kim loại"
+      ],
+      "correctAnswer": 3
+    },
+    {
+      "id": "7",
+      "topicId": 1,
+      "question": "Tổng các góc trong một tam giác bằng bao nhiêu độ?",
+      "answers": [
+        "90",
+        "180",
+        "270",
+        "360"
+      ],
+      "correctAnswer": 1
+    },
+    {
+      "id": "8",
+      "topicId": 2,
+      "question": "Ai là người lãnh đạo cuộc khởi nghĩa Lam Sơn?",
+      "answers": [
+        "Trần Hưng Đạo",
+        "Nguyễn Huệ",
+        "Lê Lợi",
+        "Quang Trung"
+      ],
+      "correctAnswer": 2
+    }
+  ],
+  "responses": [
+    {
+      "id": "1",
+      "userId": 4,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": 2
+        },
+        {
+          "questionId": 2,
+          "answer": 2
+        },
+        {
+          "questionId": 7,
+          "answer": 1
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "userId": 4,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 3,
+          "answer": 1
+        },
+        {
+          "questionId": 4,
+          "answer": 0
+        },
+        {
+          "questionId": 8,
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "a38b",
+      "userId": 4,
+      "topicId": 3,
+      "answers": [
+        {
+          "questionId": 5,
+          "answer": 1
+        },
+        {
+          "questionId": 6,
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "14e3",
+      "userId": 4,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": 0
+        },
+        {
+          "questionId": 2,
+          "answer": 0
+        },
+        {
+          "questionId": 7,
+          "answer": 2
+        }
+      ]
+    },
+    {
+      "id": "7fea",
+      "userId": 4,
+      "topicId": 2,
+      "answers": [
+        {
+          "questionId": 3,
+          "answer": 1
+        },
+        {
+          "questionId": 4,
+          "answer": 1
+        },
+        {
+          "questionId": 8,
+          "answer": 3
+        }
+      ]
+    },
+    {
+      "id": "c2f9",
+      "userId": 4,
+      "topicId": 1,
+      "answers": [
+        {
+          "questionId": 1,
+          "answer": 2
+        },
+        {
+          "questionId": 2,
+          "answer": 2
+        },
+        {
+          "questionId": 7,
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}

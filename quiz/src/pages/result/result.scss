@@ -1,0 +1,32 @@
+.result {
+    &__tag {
+        margin-left: 10px;
+
+        &--true {
+            color: rgb(0, 163, 0);
+        }
+
+        &--false{
+            color: red;
+        }
+    }
+
+    .question {
+        font-weight: 600;
+        margin-left: 20px;
+    }
+
+    .answer {
+        margin-bottom: 10px;
+        margin-left: 20px;
+
+    }
+
+    &__item--result{
+        color: red;
+    }
+
+    &__item--selected{
+        color: green;
+    }
+}

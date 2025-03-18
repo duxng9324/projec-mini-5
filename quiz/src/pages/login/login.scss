@@ -1,0 +1,24 @@
+.login{
+    padding: 30px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    &__table ,th, td {
+        border: 0;
+    }
+
+    .user-name__input{
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: 0;
+        width: 300px;
+    }
+
+    .password__input {
+        padding: 10px 20px;
+        border-radius: 30px;
+        border: 0;
+        width: 300px;   
+    }
+}
