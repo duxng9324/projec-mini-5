@@ -24,6 +24,7 @@ function LayoutDefaut() {
                         <NavLink to="/">Home</NavLink>
                         <NavLink to="/topics">Topics</NavLink>
                         <NavLink to="/answers">Answers</NavLink>
+                        <NavLink to="/create-quiz">Create quiz</NavLink>
                         <a href="/quiz" className="logout" onClick={handleLogout}>Logout</a>
                     </>
                 ) : (
