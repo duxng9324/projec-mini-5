@@ -7,6 +7,7 @@ import Register from "../pages/register";
 import PrivateRouters from "../components/PrivateRouters";
 import Quiz from "../pages/quiz";
 import Result from "../pages/result";
+import CreateQuiz from "../pages/create-quiz";
 
 export const router = [
     {
@@ -43,6 +44,10 @@ export const router = [
                     {
                         path: "topics",
                         element: <TopicsPage/>
+                    },
+                    {
+                        path: "create-quiz",
+                        element: <CreateQuiz/>
                     }
                 ]
             }
